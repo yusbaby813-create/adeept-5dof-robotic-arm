@@ -1,7 +1,8 @@
 # 5-DOF Arduino Robotic Arm & Fusion 360 CAD Assembly
 A 5-degree-of-freedom (5-DOF) servo-driven robotic arm modeled and kinematically simulated in Autodesk Fusion 360, paired with custom C++ trajectory control in the Arduino IDE.
 
-![5-DOF Robotic Arm CAD Render](./Dec) 
+![5-DOF Robotic Arm CAD Render](<./Adeept_5-DOF_Arm_2026-Dec-25_09-52-25PM-000_CustomizedView24900203822 (1).png>)
+ 
 
 ## Project Overview
     •    Mechanical Design & Kinematics: Modeled as a multi-component assembly (01_Pedestal_Base, 02_Electronics, 03_Arm_Links, 04_Wrist_Gripper_Ball, 05_Cable_Harness) with constrained Revolute Joints (J1_BaseYaw through J5_Gripper) and a geared motion link (MotionLink_GripperGears) to simulate realistic range of motion and prevent mechanical interference.
